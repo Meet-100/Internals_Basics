@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/acer/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/271255423033694052/04646bdaee794cf3a9a87efbefa06c7d/artifacts
+end_time: 1777866889389
+entry_point_name: ''
+experiment_id: '271255423033694052'
+lifecycle_stage: active
+run_id: 04646bdaee794cf3a9a87efbefa06c7d
+run_name: kindly-tern-38
+run_uuid: 04646bdaee794cf3a9a87efbefa06c7d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866878940
+status: 3
+tags: []
+user_id: acer

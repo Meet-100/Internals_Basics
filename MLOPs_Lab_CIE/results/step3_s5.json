@@ -1,0 +1,23 @@
+{
+    "total_predictions": 50,
+    "mean_prediction": 63.233972000000065,
+    "drift_detected": true,
+    "alerts": [
+        {
+            "feature": "constituency_population",
+            "train_mean": 312137.44,
+            "live_mean": 457555.4,
+            "shift": 145417.96000000002,
+            "threshold": 123340.91,
+            "status": "ALERT"
+        },
+        {
+            "feature": "candidates_count",
+            "train_mean": 9.56,
+            "live_mean": 14.48,
+            "shift": 4.92,
+            "threshold": 3.27,
+            "status": "ALERT"
+        }
+    ]
+}

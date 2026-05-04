@@ -1,0 +1,18 @@
+{
+    "experiment_name": "ballotcast-voter-turnout-pct",
+    "models": [
+        {
+            "name": "SVR",
+            "mae": 13.391926848170641,
+            "rmse": 15.431916585938183
+        },
+        {
+            "name": "RandomForest",
+            "mae": 5.145859999999973,
+            "rmse": 6.879409648363726
+        }
+    ],
+    "best_model": "RandomForest",
+    "best_metric_name": "mae",
+    "best_metric_value": 5.145859999999973
+}

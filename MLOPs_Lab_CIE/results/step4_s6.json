@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "ballotcast-voter-turnout-pct-predictor",
+    "version": 1,
+    "run_id": "cea1130df1cd4e10b45f565a476d23c9",
+    "source_metric": "mae",
+    "source_metric_value": 5.145859999999973
+}

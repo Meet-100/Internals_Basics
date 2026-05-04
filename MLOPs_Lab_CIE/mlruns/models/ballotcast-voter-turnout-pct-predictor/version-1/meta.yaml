@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1777869891463
+current_stage: None
+description: null
+last_updated_timestamp: 1777869891463
+name: ballotcast-voter-turnout-pct-predictor
+run_id: cea1130df1cd4e10b45f565a476d23c9
+run_link: null
+source: file:///C:/Users/acer/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/271255423033694052/cea1130df1cd4e10b45f565a476d23c9/artifacts/RandomForest
+status: READY
+status_message: null
+storage_location: file:///C:/Users/acer/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/271255423033694052/cea1130df1cd4e10b45f565a476d23c9/artifacts/RandomForest
+user_id: null
+version: 1

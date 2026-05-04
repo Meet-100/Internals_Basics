@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/status",
+  "predict_endpoint": "/estimate",
+  "port": 9000,
+  "health_response": {
+    "alive": true,
+    "service": "BallotCast voter_turnout_pct API"
+  },
+  "test_input": {
+    "constituency_population": 274758,
+    "candidates_count": 10,
+    "literacy_rate": 65.0,
+    "is_urban": 0
+  },
+  "prediction": 56.3772
+}

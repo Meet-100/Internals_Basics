@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/acer/OneDrive/Desktop/Internals_Basics/MLOPs_Lab_CIE/mlruns/271255423033694052/cea1130df1cd4e10b45f565a476d23c9/artifacts
+end_time: 1777866894846
+entry_point_name: ''
+experiment_id: '271255423033694052'
+lifecycle_stage: active
+run_id: cea1130df1cd4e10b45f565a476d23c9
+run_name: marvelous-midge-500
+run_uuid: cea1130df1cd4e10b45f565a476d23c9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866889522
+status: 3
+tags: []
+user_id: acer
